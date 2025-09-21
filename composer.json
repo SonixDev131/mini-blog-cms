@@ -1,0 +1,17 @@
+{
+    "name": "sonixdev131/mini-blog-cms",
+    "require-dev": {
+        "pestphp/pest": "^4.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sonixdev131\\MiniBlogCms\\": "src/"
+        }
+    },
+    "require": {},
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
